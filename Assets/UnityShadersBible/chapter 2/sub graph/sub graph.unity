@@ -20,9 +20,9 @@ RenderSettings:
   m_FogDensity: 0.01
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0, g: 0.033644795, b: 1, a: 1}
-  m_AmbientEquatorColor: {r: 1, g: 0.99861836, b: 0, a: 1}
-  m_AmbientGroundColor: {r: 1, g: 0.41707206, b: 0, a: 1}
+  m_AmbientSkyColor: {r: 0.7056604, g: 0, b: 0, a: 1}
+  m_AmbientEquatorColor: {r: 1, g: 0.9203526, b: 0.028301716, a: 1}
+  m_AmbientGroundColor: {r: 1, g: 0.013207495, b: 0.67802626, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -129,11 +129,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 87824cbd1d6356f4c82b9dc881a8177b, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.202
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87824cbd1d6356f4c82b9dc881a8177b, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.102
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 87824cbd1d6356f4c82b9dc881a8177b, type: 3}
       propertyPath: m_LocalPosition.z
