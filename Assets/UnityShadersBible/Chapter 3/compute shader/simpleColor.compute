@@ -1,0 +1,21 @@
+// Each #kernel tells which function to compile; you can have many kernels
+#pragma kernel CSMain
+
+// Create a RenderTexture with enableRandomWrite flag and set it
+// with cs.SetTexture
+RWTexture2D<float4> Result;
+Texture2D<float4> Albedo;
+SamplerState sampler_Albedo;
+
+[numthreads(8,8,1)]
+void CSMain (uint3 id : SV_DispatchThreadID)
+{
+    // TODO: insert actual code here!
+    uint u;
+    uint v;
+    Result.GetDimensions(u,v);
+    float2 uv = float2(id.xy / float2(u, v));
+    float4 albedo = Albedo.SampleLevel(sampler_Albedo, uv, 0);
+
+    Result[id.xy] = float4(0,1,0,1);
+}
