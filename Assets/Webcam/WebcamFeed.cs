@@ -6,6 +6,7 @@ public class WebcamFeed : MonoBehaviour
 {
     private RawImage image;
     private WebCamTexture webcam;
+    public WebCamTexture Webcam => webcam;
 
     private void OnEnable()
     {
